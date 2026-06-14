@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denisse ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    overflow:hidden;
+    height:100vh;
+    font-family:Georgia, serif;
+}
+
+.titulo{
+    position:absolute;
+    top:20px;
+    width:100%;
+    text-align:center;
+    color:#ff8cc8;
+    font-size:3rem;
+    text-shadow:
+    0 0 10px #ff8cc8,
+    0 0 20px #ff8cc8,
+    0 0 40px #ff8cc8;
+}
+
+.contenedor{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:90%;
+}
+
+.letra{
+    color:white;
+    text-align:center;
+    font-size:2.2rem;
+    line-height:1.6;
+    text-shadow:
+    0 0 10px white,
+    0 0 20px pink,
+    0 0 40px pink;
+    animation:fade 3s ease-in-out;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.corazon{
+    position:absolute;
+    color:#ff4d88;
+    pointer-events:none;
+    animation:subir linear forwards;
+}
+
+@keyframes subir{
+
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-100px);
+        opacity:0;
+    }
+
+}
+
+.music{
+    position:fixed;
+    bottom:15px;
+    left:50%;
+    transform:translateX(-50%);
+    width:95%;
+    max-width:660px;
+}
+
+</style>
+</head>
+<body>
+
+<h1 class="titulo">❤️ Denisse ❤️</h1>
+
+<div class="contenedor">
+    <div class="letra" id="texto"></div>
+</div>
+
+<div class="music">
+<iframe
+allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write"
+frameborder="0"
+height="175"
+style="width:100%;overflow:hidden;border-radius:12px;"
+sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
+src="https://embed.music.apple.com/mx/song/doma/1224228207">
+</iframe>
+</div>
+
+<script>
+
+const frases = [
+
+"solo es cuestión de tiempo",
+
+"debo interpretar tus gritos",
+
+"tus llamadas, tus caricias entrecortadas",
+
+"y tus arranques de pasión",
+
+"debo buscar dentro de tanto desperfecto",
+
+"la moraleja de este cuento",
+
+"
